@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">IG.LOCAL</string>
+    <string name="username">kayfadyh_</string>
+    <string name="lbl_post">Post</string>
+    <string name="lbl_follower">Follower</string>
+    <string name="lbl_following">Following</string>
+    <string name="lbl_name">Kayfa Dyah Wulandari</string>
+    <string name="lbl_edit">Edit Profile</string>
+    <string name="lbl_share">Share</string>
+</resources>
